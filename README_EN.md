@@ -111,3 +111,7 @@ AudioGain.cmd -Db 6
 - Re-encoding lossy formats causes generation loss; use lossless sources when best quality matters
 - Files are processed in sorted filename order with progress output
 - The console uses UTF-8 (`chcp 65001`) to render the Chinese and English interface correctly
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
